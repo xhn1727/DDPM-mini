@@ -1,0 +1,20 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data and generated artifacts
+data/
+datasets/
+checkpoints/
+outputs/
+runs/
+*.pt
+*.pth
+
+# Local files
+.DS_Store
+.env
+
